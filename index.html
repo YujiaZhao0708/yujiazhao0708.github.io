@@ -13,9 +13,9 @@
   <meta property="og:description" content="TransUniverse (TU), AI for transportation science, and end-to-end autonomous driving at Tongji University.">
   <meta property="og:type" content="profile">
   <link rel="icon" type="image/jpeg" href="yujia-zhao.jpeg">
-  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="main.css?v=20261217b">
   <link rel="license" href="LICENSE.txt">
-  <script defer src="main.js"></script>
+  <script defer src="main.js?v=20261217b"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -77,6 +77,7 @@
         <h2 id="about-heading"><span aria-hidden="true">💬</span> About Me</h2>
         <p>I am a Ph.D. student in Transportation Engineering at <a href="https://en.tongji.edu.cn/">Tongji University</a>, jointly advised by <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Prof.&nbsp;Jian&nbsp;Sun</a> and <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Prof.&nbsp;Ying&nbsp;Ni</a> in the <a href="https://tops.tongji.edu.cn/">TOPS Lab</a>. I received my B.E. in Traffic Engineering from <a href="https://en.swjtu.edu.cn/">Southwest Jiaotong University</a>.</p>
         <p>My main project is <a href="#transuniverse"><strong>TransUniverse (TU)</strong></a>, where I develop AI agents for scientific discovery in transportation. I also study <a href="#autonomous-driving"><strong>end-to-end autonomous driving</strong></a>, focusing on how feedback from closed-loop simulation can guide training.</p>
+        <p>I have published <a href="#selected-publications"><strong>8 papers</strong></a> (6 journal articles and 2 conference papers), including 3 as first author.</p>
         <p>For research questions or collaborations, please contact me at <a href="mailto:zyj0708@tongji.edu.cn">zyj0708@tongji.edu.cn</a>.</p>
       </section>
       <section id="research" aria-labelledby="research-heading">
@@ -107,32 +108,52 @@
       <section id="news" aria-labelledby="news-heading">
         <h2 id="news-heading"><span aria-hidden="true">🔥</span> News</h2>
         <ul class="news">
-          <li><time datetime="2027-01">2027.01</time> <span aria-hidden="true">🎉</span> Our three posters at the <a href="https://www.nationalacademies.org/events/887">2027 TRB Annual Meeting</a> will include work on training data selection and corrective replay for autonomous driving.</li>
-          <li><time datetime="2026-12">2026.12</time> <span aria-hidden="true">🎉</span> We released the <a href="https://yujiazhao0708.github.io/TU/">TransUniverse project page</a> and <a href="https://github.com/YujiaZhao0708/TU">core search code</a> for four transportation research tasks.</li>
-          <li><time datetime="2026-12">2026.12</time> <span aria-hidden="true">🎉</span> Our study of <a href="https://doi.org/10.1016/j.aap.2026.108906">hazard recognition by vision–language models</a> is now online in <em>Accident Analysis &amp; Prevention</em>.</li>
-          <li><time datetime="2026-09">2026.09</time> <span aria-hidden="true">🎤</span> I gave a talk titled <a href="https://tops.tongji.edu.cn/info/1002/2724.htm">Scientists at Play, Agents at Scale</a> to new graduate students at TOPS Lab.</li>
-          <li><time datetime="2026-08">2026.08</time> Our preprint on <a href="https://doi.org/10.2139/ssrn.7275599">pre-crash safety in closed-loop autonomous driving</a> is available on SSRN.</li>
-          <li><time datetime="2026-06">2026.06</time> <span aria-hidden="true">🎉</span> Our work on <a href="https://doi.org/10.1109/IV66570.2026.11623855">high-risk interactions</a> and <a href="https://doi.org/10.1109/IV66570.2026.11623921">driver takeover requests</a> was presented at IEEE IV 2026.</li>
-          <li><time datetime="2026-01">2026.01</time> Our paper on <a href="https://doi.org/10.1016/j.aap.2026.108417">ARISE</a> for simulating rare, high-risk encounters appeared online in <em>Accident Analysis &amp; Prevention</em>.</li>
+          <li><time datetime="2027-01-10">Jan 10–14, 2027</time><div><strong>Upcoming</strong> · We have three posters at the <a href="https://www.nationalacademies.org/events/887">106th TRB Annual Meeting</a> in Washington, D.C. On Jan 11, Session 2137 will feature two of them, on training data selection and corrective replay.</div></li>
+          <li><time datetime="2026-12-10">Dec 10, 2026</time><div>We released the <a href="https://yujiazhao0708.github.io/TU/">TransUniverse project page</a> and <a href="https://github.com/YujiaZhao0708/TU">search code</a> for four transportation research tasks.</div></li>
+          <li><time datetime="2026-12-07">Dec 7, 2026</time><div><em>Accident Analysis &amp; Prevention</em> published our <a href="#vlm">study of how vision–language models miss driving hazards</a> online.</div></li>
+          <li><time datetime="2026-10-15">Oct 15, 2026</time><div>Our <a href="#cycling">cycling capability model</a> appeared in Volume 700 of <em>Physica A</em>.</div></li>
+          <li><time datetime="2026-09-11">Sep 11, 2026</time><div>I gave the talk <a href="https://tops.tongji.edu.cn/info/1002/2724.htm">Scientists at Play, Agents at Scale</a> at the TOPS Lab welcome meeting for new graduate students.</div></li>
+          <li><time datetime="2026-09-01">Sep 1, 2026</time><div><em>Transportation Research Part C</em> published our <a href="#chain">study of why drivers fail to take over</a> online.</div></li>
+          <li><time datetime="2026-08-29">Aug 29, 2026</time><div>Our paper on <a href="#cycling">how cycling ability shapes decisions and movement</a> went online in <em>Physica A</em>.</div></li>
+          <li><time datetime="2026-08-20">Aug 20, 2026</time><div><em>Transportation Research Part C</em> accepted our paper on <a href="#chain">driver takeover failures and safety interventions</a>.</div></li>
+          <li><time datetime="2026-08-14">Aug 14, 2026</time><div><em>Transportation Research Part C</em> published <a href="#cbtor">CBTOR-Design</a>, our method for adapting takeover requests to the stage where a driver needs more time.</div></li>
+          <li><time datetime="2026-08">Aug 2026</time><div>We shared a <a href="#precrash">preprint on pre-crash safety</a> that combines risk-based training with replay of recurring failures.</div></li>
+          <li><time datetime="2026-07-30">Jul 30, 2026</time><div>Our IEEE IV paper on <a href="#requests">alerts for the three stages of driver takeover</a> became available on IEEE Xplore.</div></li>
+          <li><time datetime="2026-06-22">Jun 22–25, 2026</time><div>We presented <a href="#piag">PIAG for high-risk driving scenarios</a> and our work on <a href="#requests">driver takeover requests</a> at the IEEE Intelligent Vehicles Symposium in Plymouth, Michigan.</div></li>
+          <li><time datetime="2026-06-17">Jun 17, 2026</time><div><a href="#gais">GAIS</a>, our model of cyclist groups interacting with vehicles, appeared in <em>IEEE Transactions on Intelligent Transportation Systems</em> as an early access article.</div></li>
+          <li><time datetime="2026-05-18">May 18, 2026</time><div><em>IEEE Transactions on Intelligent Transportation Systems</em> accepted our <a href="#gais">paper on vehicle–cyclist interactions</a>.</div></li>
+          <li><time datetime="2026-05-15">May 15, 2026</time><div>We posted the <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6770231">preprint</a> of our <a href="#cycling">bicycle simulation study</a> on SSRN.</div></li>
+          <li><time datetime="2026-01-23">Jan 23, 2026</time><div><em>Accident Analysis &amp; Prevention</em> published <a href="#arise">ARISE</a> online. The method searches for rare, high-risk encounters in simulation.</div></li>
+          <li><time datetime="2026-01-16">Jan 16, 2026</time><div><em>Accident Analysis &amp; Prevention</em> accepted our <a href="#arise">paper on interactions between automated vehicles and vulnerable road users</a>.</div></li>
         </ul>
       </section>
       <section id="selected-publications" aria-labelledby="pub-heading">
         <h2 id="pub-heading"><span aria-hidden="true">📝</span> Selected Publications</h2>
-        <article class="paper" id="vlm">
+        <div class="pub-filter" role="group" aria-label="Filter publications">
+          <button type="button" aria-pressed="true" data-filter="all" title="All publications">All (8)</button>
+          <button type="button" aria-pressed="false" data-filter="first" title="First-author publications">First author (3)</button>
+          <button type="button" aria-pressed="false" data-filter="aap" title="Accident Analysis &amp; Prevention">AA&amp;P (2)</button>
+          <button type="button" aria-pressed="false" data-filter="trc" title="Transportation Research Part C">TR Part C (2)</button>
+          <button type="button" aria-pressed="false" data-filter="tits" title="IEEE Transactions on Intelligent Transportation Systems">IEEE T-ITS (1)</button>
+          <button type="button" aria-pressed="false" data-filter="physica" title="Physica A">Physica A (1)</button>
+          <button type="button" aria-pressed="false" data-filter="iv" title="IEEE Intelligent Vehicles Symposium">IEEE IV (2)</button>
+        </div>
+        <p class="sr-only" id="pub-status" aria-live="polite"></p>
+        <article class="paper" id="vlm" data-venue="aap" data-first>
           <a class="paper-figure" href="vlm.png" aria-label="Enlarge the VLM evaluation framework">
-            <img src="vlm.png" width="1528" height="814" alt="Evaluation, diagnosis and targeted adaptation of vision–language models for driving scenes">
+            <img loading="lazy" src="vlm.png" width="1528" height="814" alt="Evaluation, diagnosis and targeted adaptation of vision–language models for driving scenes">
             <span class="badge">AA&amp;P 2027</span>
           </a>
           <div class="paper-text">
             <h3><a href="https://doi.org/10.1016/j.aap.2026.108906">Failure-driven diagnosis and targeted adaptation of vision–language models for safety-critical scene understanding in end-to-end autonomous driving</a></h3>
             <p><strong>Yujia Zhao</strong>, Jie Wang, Shihan Wang, Zhenghang Yan, Haotian Shi, Jie Sun, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a>, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a></p>
-            <p><em>Accident Analysis &amp; Prevention</em>, 241, 108906. Online December 2026.</p>
+            <p><em>Accident Analysis &amp; Prevention</em>, 241, 108906, 2027. Online Dec 7, 2026.</p>
             <ul>
-              <li>We evaluated how well vision–language models understood hazards in 720 real-world driving clips. Training on examples of recurring failures improved the held-out score from 0.6522 to 0.7133.</li>
+              <li>We tested vision–language models on 720 driving clips. Training on recurring errors raised the score on held-out scenes from 0.6522 to 0.7133.</li>
             </ul>
           </div>
         </article>
-        <article class="paper" id="arise">
+        <article class="paper" id="arise" data-venue="aap" data-first>
           <a class="paper-figure" href="arise.png" aria-label="Enlarge the ARISE framework">
             <img loading="lazy" src="arise.png" width="1587" height="615" alt="ARISE uses inverse networks to find combinations of road user behaviors that lead to high-risk encounters">
             <span class="badge">AA&amp;P 2026</span>
@@ -140,13 +161,13 @@
           <div class="paper-text">
             <h3><a href="https://doi.org/10.1016/j.aap.2026.108417">Adaptive risk inversion with iterative exploration for high-risk AV–VRU interactions</a></h3>
             <p><strong>Yujia Zhao</strong>, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a>, Jialin Fan, Jie Wang, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a>, Shaoxiong Tian, Qiang Wang</p>
-            <p><em>Accident Analysis &amp; Prevention</em>, 228, 108417, 2026.</p>
+            <p><em>Accident Analysis &amp; Prevention</em>, 228, 108417, 2026. Online Jan 23, 2026.</p>
             <ul>
-              <li>ARISE uses feedback from simulated encounters to identify which combinations of pedestrian and cyclist behaviors put automated vehicles at risk.</li>
+              <li>ARISE works backward from a target level of risk to find combinations of pedestrian and cyclist behavior that lead to dangerous encounters with automated vehicles.</li>
             </ul>
           </div>
         </article>
-        <article class="paper" id="piag">
+        <article class="paper" id="piag" data-venue="iv" data-first>
           <a class="paper-figure" href="piag.png" aria-label="Enlarge the PIAG framework">
             <img loading="lazy" src="piag.png" width="1572" height="702" alt="PIAG encodes a traffic scene and adjusts the movements of vulnerable road users during simulation">
             <span class="badge">IEEE IV 2026</span>
@@ -154,13 +175,41 @@
           <div class="paper-text">
             <h3><a href="https://doi.org/10.1109/IV66570.2026.11623855">Adversarial Generation of Rare and High-Risk AV–VRU Interactions: A Physics-Informed Framework with Adaptive Risk Guidance</a></h3>
             <p><strong>Yujia Zhao</strong>, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a>, Yixin Li, Jialin Fan, Jie Wang</p>
-            <p><em>IEEE Intelligent Vehicles Symposium</em>, 2026.</p>
+            <p><em>IEEE Intelligent Vehicles Symposium</em>, Plymouth, Michigan, 2026.</p>
             <ul>
-              <li>PIAG adjusts the paths of vulnerable road users to challenge a driving policy while keeping their motion physically plausible and consistent with the road layout.</li>
+              <li>PIAG changes the paths of pedestrians and cyclists to generate challenging encounters while respecting the road layout and physical limits on motion.</li>
             </ul>
           </div>
         </article>
-        <article class="paper" id="gais">
+        <article class="paper" id="chain" data-venue="trc">
+          <a class="paper-figure" href="chain.png" aria-label="Enlarge the takeover intervention diagram" title="Fig. 13 · Online safety intervention during a driver takeover">
+            <img loading="lazy" src="chain.png" width="1555" height="681" alt="How risk estimates guide adaptive alerts, takeover monitoring and a minimum-risk maneuver">
+            <span class="badge">TR Part C 2027</span>
+          </a>
+          <div class="paper-text">
+            <h3><a href="https://doi.org/10.1016/j.trc.2026.105972">Chain-like cognitive processes in human-machine co-driving: Uncovering causal-chain mechanisms of driver takeover failure</a></h3>
+            <p>Jie Wang, Haotian Shi, <strong>Yujia Zhao</strong>, <a href="https://zxc-tju.github.io/">Xiaocong Zhao</a>, Haoyang Liang, Peng Hang, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
+            <p><em>Transportation Research Part C: Emerging Technologies</em>, 194, 105972, 2027. Online Sep 1, 2026.</p>
+            <ul>
+              <li>In a simulator study with 41 drivers, we traced how time pressure and delays in regaining control led to collisions. Adaptive warnings shortened overall takeover time by 0.31 seconds.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="paper" id="cbtor" data-venue="trc">
+          <a class="paper-figure" href="cbtor.png" aria-label="Enlarge the CBTOR-Design framework" title="Fig. 1 · CBTOR-Design for adaptive takeover requests">
+            <img loading="lazy" src="cbtor.png" width="1598" height="843" alt="CBTOR-Design detects delays in posture, perception or cognition, then selects a takeover request">
+            <span class="badge">TR Part C 2026</span>
+          </a>
+          <div class="paper-text">
+            <h3><a href="https://doi.org/10.1016/j.trc.2026.105930">Toward driver stage-wise takeover behavior in autonomous driving: A cognitive process modeling approach for adaptive takeover requests design</a></h3>
+            <p>Jie Wang, <strong>Yujia Zhao</strong>, <a href="https://zxc-tju.github.io/">Xiaocong Zhao</a>, Haotian Shi, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
+            <p><em>Transportation Research Part C: Emerging Technologies</em>, 193, 105930, 2026. Online Aug 14, 2026.</p>
+            <ul>
+              <li>CBTOR-Design identifies which stage delays a driver’s return to control and adapts the warning accordingly. It identified the limiting stage with over 90% precision in each of the three stages.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="paper" id="gais" data-venue="tits">
           <a class="paper-figure" href="gais.png" aria-label="Enlarge the GAIS framework">
             <img loading="lazy" src="gais.png" width="1548" height="726" alt="GAIS learns how cyclists in a group follow one another when crossing an intersection">
             <span class="badge">IEEE T-ITS 2026</span>
@@ -168,27 +217,53 @@
           <div class="paper-text">
             <h3><a href="https://doi.org/10.1109/TITS.2026.3695536">Group-Aware Interactive Scenario Generation for Vehicle-Cyclist Interactions in Mixed-Traffic Autonomous Driving</a></h3>
             <p><a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a>, <strong>Yujia Zhao</strong>, Jianqiang Li, Jialin Fan, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
-            <p><em>IEEE Transactions on Intelligent Transportation Systems</em>, 2026.</p>
+            <p><em>IEEE Transactions on Intelligent Transportation Systems</em>, early access, 2026.</p>
             <ul>
-              <li>We model how one cyclist’s decision to cross or yield influences others in the group, then use these relationships to simulate interactions with vehicles at intersections.</li>
+              <li>GAIS models how one cyclist’s decision to cross or yield affects others in a group. We use these dependencies to simulate encounters with vehicles at intersections.</li>
             </ul>
           </div>
         </article>
-        <ul class="additional">
-          <li><a href="https://doi.org/10.1016/j.trc.2026.105972">Chain-like cognitive processes in human-machine co-driving: Uncovering causal-chain mechanisms of driver takeover failure</a>. Jie Wang, Haotian Shi, <strong>Yujia Zhao</strong>, <a href="https://zxc-tju.github.io/">Xiaocong Zhao</a>, Haoyang Liang, Peng Hang, Jian Sun. <em>Transportation Research Part C: Emerging Technologies</em>, 194, 105972, 2027.</li>
-          <li><a href="https://doi.org/10.1016/j.trc.2026.105930">Toward driver stage-wise takeover behavior in autonomous driving: A cognitive process modeling approach for adaptive takeover requests design</a>. Jie Wang, <strong>Yujia Zhao</strong>, <a href="https://zxc-tju.github.io/">Xiaocong Zhao</a>, Haotian Shi, Jian Sun. <em>Transportation Research Part C: Emerging Technologies</em>, 193, 105930, 2026.</li>
-          <li><a href="https://doi.org/10.1016/j.physa.2026.132000">Incorporating human factors into bicycle microscopic simulation: Methods and applications for modelling cycling capability</a>. Yixin Li, Ying Ni, Xuejian Chen, <strong>Yujia Zhao</strong>, Cheng Xu, Ze Wang, Jian Sun. <em>Physica A: Statistical Mechanics and its Applications</em>, 700, 132000, 2026.</li>
-          <li><a href="https://doi.org/10.1109/IV66570.2026.11623921">Optimizing Takeover Request Strategies in Automated Driving: A Behavioral Stage-Based Cognitive Process Modeling Approach</a>. Jie Wang, <strong>Yujia Zhao</strong>, Haotian Shi, Jian Sun. <em>IEEE Intelligent Vehicles Symposium</em>, 2026.</li>
-        </ul>
-        <p>Full publication list on <a href="https://scholar.google.com/citations?user=1VQ9w4EAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Yujia-Zhao-27">ResearchGate</a>.</p>
+        <article class="paper" id="cycling" data-venue="physica">
+          <a class="paper-figure" href="cycling.png" aria-label="Enlarge the bicycle trajectory study site" title="Fig. 9 · Survey site and bicycle trajectories in the author preprint">
+            <img loading="lazy" src="cycling.png" width="1260" height="540" alt="Road section, camera viewpoint and observed bicycle trajectories at the Shanghai study site">
+            <span class="badge">Physica A 2026</span>
+          </a>
+          <div class="paper-text">
+            <h3><a href="https://doi.org/10.1016/j.physa.2026.132000">Incorporating human factors into bicycle microscopic simulation: Methods and applications for modelling cycling capability</a></h3>
+            <p>Yixin Li, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a>, Xuejian Chen, <strong>Yujia Zhao</strong>, Cheng Xu, Ze Wang, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
+            <p><em>Physica A: Statistical Mechanics and its Applications</em>, 700, 132000, 2026.</p>
+            <ul>
+              <li>We modeled how riders balance task demands against their cycling ability. We compared simulated movement with 1,256 observed bicycle trajectories and found the largest gains in following and free riding.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="paper" id="requests" data-venue="iv">
+          <a class="paper-figure" href="requests.png" aria-label="Enlarge the IEEE IV takeover request framework" title="Fig. 2 · Design and experimental evaluation of takeover requests">
+            <img loading="lazy" src="requests.png" width="1753" height="876" alt="Acoustic, multimodal and semantic cues in a three-stage design for driver takeover requests">
+            <span class="badge">IEEE IV 2026</span>
+          </a>
+          <div class="paper-text">
+            <h3><a href="https://doi.org/10.1109/IV66570.2026.11623921">Optimizing Takeover Request Strategies in Automated Driving: A Behavioral Stage-Based Cognitive Process Modeling Approach</a></h3>
+            <p>Jie Wang, <strong>Yujia Zhao</strong>, Haotian Shi, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
+            <p><em>IEEE Intelligent Vehicles Symposium</em>, Plymouth, Michigan, 2026.</p>
+            <ul>
+              <li>We tested how sound, combinations of sensory cues and message content affect a driver’s return to control. The design cut reaction times for posture, perception and cognition by 0.27, 0.48 and 0.15 seconds, respectively.</li>
+            </ul>
+          </div>
+        </article>
+        <p class="full-list">Full publication list on <a href="https://scholar.google.com/citations?user=1VQ9w4EAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Yujia-Zhao-27">ResearchGate</a>.</p>
       </section>
       <section id="preprints" aria-labelledby="pre-heading">
         <h2 id="pre-heading"><span aria-hidden="true">📄</span> Preprints</h2>
-        <article class="citation" id="precrash">
+        <article class="paper" id="precrash">
+          <a class="paper-figure" href="precrash.png" aria-label="Enlarge the pre-crash safety framework">
+            <img loading="lazy" src="precrash.png" width="1461" height="627" alt="Framework for risk-based training, replay of recurring failures and closed-loop evaluation">
+            <span class="badge">Preprint 2026</span>
+          </a>
           <div class="paper-text">
-            <h3><a href="https://doi.org/10.2139/ssrn.7275599">Towards Pre-Crash Safety in Closed-Loop Autonomous Driving: A Surrogate-Safety-Informed Curriculum and Corrective Replay Framework</a></h3>
+            <h3>Towards Pre-Crash Safety in Closed-Loop Autonomous Driving: A Surrogate-Safety-Informed Curriculum and Corrective Replay Framework</h3>
             <p><strong>Yujia Zhao</strong>, Jie Wang, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a>, Haotian Shi, Jie Sun, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
-            <p><em>SSRN</em>, August 2026.</p>
+            <p>August 2026 · DOI 10.2139/ssrn.7275599 · <a href="mailto:zyj0708@tongji.edu.cn?subject=Pre-crash%20safety%20preprint">Request a copy</a></p>
             <ul>
               <li>With the same training budget, we compared a risk-based curriculum, replay of recurring failures, and a combination of the two. The combined approach achieved the highest V-Max score on the held-out test set.</li>
             </ul>
