@@ -98,9 +98,9 @@
           </a>
           <div class="paper-text">
             <h3>End-to-End Autonomous Driving</h3>
-            <p>A driving policy can match recorded trajectories yet make mistakes when its own actions change the scene. I use a limited number of closed-loop tests to decide which driving logs to sample, which scenarios to introduce first, and which failures to replay during training.</p>
-            <p>I also study whether vision–language models can explain a driving decision using evidence from the scene.</p>
-            <p class="resources"><a href="#precrash">Closed-loop training</a> · <a href="#vlm">Scene understanding</a> · <a href="https://github.com/YujiaZhao0708/VITAL">VITAL benchmark</a></p>
+            <p>A driving policy can match recorded trajectories yet fail when its own actions change the scene. I use a limited number of closed-loop tests to select driving logs for training.</p>
+            <p>Two of our studies in <em>Accident Analysis &amp; Prevention</em> examine pre-crash safety. One identifies when vision–language models miss emerging hazards. The other tests whether using safety feedback to guide training and replay recurring failures reduces risk in closed-loop simulation.</p>
+            <p class="resources"><a href="#vlm">Failure diagnosis</a> · <a href="#precrash">Closed-loop training</a> · <a href="https://github.com/YujiaZhao0708/VITAL">VITAL benchmark</a></p>
           </div>
         </article>
       </section>
@@ -108,15 +108,17 @@
         <h2 id="news-heading"><span aria-hidden="true">🔥</span> News</h2>
         <ul class="news">
           <li><time datetime="2027-01-10">Jan 10–14, 2027</time><div><strong>Upcoming</strong> · Three of our papers on training data allocation, pre-crash safety, and vision–language reasoning for automated driving have been selected for poster presentation at the <a href="https://www.nationalacademies.org/events/887">106th TRB Annual Meeting</a> in Washington, D.C.</div></li>
+          <li><time datetime="2026-12-18">Dec 18, 2026</time><div><em>Accident Analysis &amp; Prevention</em> <small class="journal-rank" title="2026 Journal Citation Reports · Transportation · JIF rank 6/66">(SSCI,&nbsp;JCR&nbsp;Q1)</small> accepted our paper on <a href="#precrash">using safety feedback to reduce pre-crash risk in closed-loop autonomous driving</a>.</div></li>
           <li><time datetime="2026-12-10">Dec 10, 2026</time><div>We released the <a href="https://yujiazhao0708.github.io/TU/">TransUniverse project page</a> and <a href="https://github.com/YujiaZhao0708/TU">search code</a> for four transportation research tasks.</div></li>
           <li><time datetime="2026-12-07">Dec 7, 2026</time><div><em>Accident Analysis &amp; Prevention</em> <small class="journal-rank" title="2026 Journal Citation Reports · Transportation · JIF rank 6/66">(SSCI,&nbsp;JCR&nbsp;Q1)</small> published our <a href="#vlm">study of how vision–language models miss driving hazards</a> online.</div></li>
+          <li><time datetime="2026-11-25">Nov 25, 2026</time><div><em>Accident Analysis &amp; Prevention</em> <small class="journal-rank" title="2026 Journal Citation Reports · Transportation · JIF rank 6/66">(SSCI,&nbsp;JCR&nbsp;Q1)</small> accepted our paper on <a href="#vlm">identifying and correcting recurring errors in how vision–language models interpret driving scenes</a>.</div></li>
           <li><time datetime="2026-10-15">Oct 15, 2026</time><div>Our <a href="#cycling">cycling capability model</a> appeared in Volume 700 of <em>Physica A</em> <small class="journal-rank" title="2026 Journal Citation Reports · Physics, Multidisciplinary · JIF rank 29/112">(SCIE,&nbsp;JCR&nbsp;Q2)</small>.</div></li>
           <li><time datetime="2026-09-11">Sep 11, 2026</time><div>I gave the talk <a href="https://tops.tongji.edu.cn/info/1002/2724.htm">Scientists at Play, Agents at Scale</a> at the TOPS Lab welcome meeting for new graduate students.</div></li>
           <li><time datetime="2026-09-01">Sep 1, 2026</time><div><em>Transportation Research Part C</em> <small class="journal-rank" title="2026 Journal Citation Reports · Transportation Science &amp; Technology · JIF rank 11/80">(SCIE,&nbsp;JCR&nbsp;Q1)</small> published our <a href="#chain">study of why drivers fail to take over</a> online.</div></li>
           <li><time datetime="2026-08-29">Aug 29, 2026</time><div>Our paper on <a href="#cycling">how cycling ability shapes decisions and movement</a> went online in <em>Physica A</em> <small class="journal-rank" title="2026 Journal Citation Reports · Physics, Multidisciplinary · JIF rank 29/112">(SCIE,&nbsp;JCR&nbsp;Q2)</small>.</div></li>
           <li><time datetime="2026-08-20">Aug 20, 2026</time><div><em>Transportation Research Part C</em> <small class="journal-rank" title="2026 Journal Citation Reports · Transportation Science &amp; Technology · JIF rank 11/80">(SCIE,&nbsp;JCR&nbsp;Q1)</small> accepted our paper on <a href="#chain">driver takeover failures and safety interventions</a>.</div></li>
           <li><time datetime="2026-08-14">Aug 14, 2026</time><div><em>Transportation Research Part C</em> <small class="journal-rank" title="2026 Journal Citation Reports · Transportation Science &amp; Technology · JIF rank 11/80">(SCIE,&nbsp;JCR&nbsp;Q1)</small> published <a href="#cbtor">CBTOR-Design</a>, our method for adapting takeover requests to the stage where a driver needs more time.</div></li>
-          <li><time datetime="2026-08">Aug 2026</time><div>We shared a <a href="#precrash">preprint on pre-crash safety</a> that combines risk-based training with replay of recurring failures.</div></li>
+          <li><time datetime="2026-08">Aug 2026</time><div>We shared an early version of our <a href="#precrash">pre-crash safety study</a> on SSRN (preprint DOI 10.2139/ssrn.7275599).</div></li>
           <li><time datetime="2026-07-30">Jul 30, 2026</time><div>Our IEEE IV paper on <a href="#requests">alerts for the three stages of driver takeover</a> became available on IEEE Xplore.</div></li>
           <li><time datetime="2026-06-22">Jun 22–25, 2026</time><div>We presented <a href="#piag">PIAG for high-risk driving scenarios</a> and our work on <a href="#requests">driver takeover requests</a> at the IEEE Intelligent Vehicles Symposium in Plymouth, Michigan.</div></li>
           <li><time datetime="2026-06-17">Jun 17, 2026</time><div><a href="#gais">GAIS</a>, our model of cyclist groups interacting with vehicles, appeared in <em>IEEE Transactions on Intelligent Transportation Systems</em> <small class="journal-rank" title="2026 Journal Citation Reports · Transportation Science &amp; Technology · JIF rank 7/80">(SCIE,&nbsp;JCR&nbsp;Q1)</small> as an early access article.</div></li>
@@ -130,15 +132,29 @@
       <section id="selected-publications" aria-labelledby="pub-heading">
         <h2 id="pub-heading"><span aria-hidden="true">📝</span> Selected Publications</h2>
         <div class="pub-filter" role="group" aria-label="Filter publications">
-          <button type="button" aria-pressed="true" data-filter="all" title="All publications">All (8)</button>
-          <button type="button" aria-pressed="false" data-filter="first" title="First-author publications">First author (3)</button>
-          <button type="button" aria-pressed="false" data-filter="aap" title="Accident Analysis &amp; Prevention">AA&amp;P (2)</button>
+          <button type="button" aria-pressed="true" data-filter="all" title="All publications">All (9)</button>
+          <button type="button" aria-pressed="false" data-filter="first" title="First-author publications">First author (4)</button>
+          <button type="button" aria-pressed="false" data-filter="aap" title="Accident Analysis &amp; Prevention">AA&amp;P (3)</button>
           <button type="button" aria-pressed="false" data-filter="trc" title="Transportation Research Part C">TR Part C (2)</button>
           <button type="button" aria-pressed="false" data-filter="tits" title="IEEE Transactions on Intelligent Transportation Systems">IEEE T-ITS (1)</button>
           <button type="button" aria-pressed="false" data-filter="physica" title="Physica A">Physica A (1)</button>
           <button type="button" aria-pressed="false" data-filter="iv" title="IEEE Intelligent Vehicles Symposium">IEEE IV (2)</button>
         </div>
         <p class="sr-only" id="pub-status" aria-live="polite"></p>
+        <article class="paper" id="precrash" data-venue="aap" data-first>
+          <a class="paper-figure" href="precrash.png" aria-label="Enlarge the pre-crash safety framework">
+            <img loading="lazy" src="precrash.png" width="1461" height="627" alt="Framework for risk-based training, replay of recurring failures and closed-loop evaluation">
+            <span class="badge">AA&amp;P · Accepted</span>
+          </a>
+          <div class="paper-text">
+            <h3><strong>Towards Pre-Crash Safety in Closed-Loop Autonomous Driving: A Safety-Feedback-Guided Curriculum and Corrective Replay Framework</strong></h3>
+            <p><strong>Yujia Zhao</strong>, Jie Wang, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a>, Haotian Shi, Jie Sun, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
+            <p><em>Accident Analysis &amp; Prevention</em> · Accepted <time datetime="2026-12-18">Dec 18, 2026</time> · <a href="mailto:zyj0708@tongji.edu.cn?subject=Pre-crash%20safety%20paper">Request a copy</a></p>
+            <ul>
+              <li>We introduced scenarios by risk level and retested the policy to decide which failures to replay. With equal training budgets, this approach achieved the lowest mean collision rate and highest V-Max score among four strategies in simulation.</li>
+            </ul>
+          </div>
+        </article>
         <article class="paper" id="vlm" data-venue="aap" data-first>
           <a class="paper-figure" href="vlm.png" aria-label="Enlarge the VLM evaluation framework">
             <img loading="lazy" src="vlm.png" width="1528" height="814" alt="Evaluation, diagnosis and targeted adaptation of vision–language models for driving scenes">
@@ -149,7 +165,7 @@
             <p><strong>Yujia Zhao</strong>, Jie Wang, Shihan Wang, Zhenghang Yan, Haotian Shi, Jie Sun, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a>, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a></p>
             <p><em>Accident Analysis &amp; Prevention</em>, 241, 108906, 2027. Online Dec 7, 2026.</p>
             <ul>
-              <li>We tested vision–language models on 720 driving clips. Training on recurring errors raised the score on held-out scenes from 0.6522 to 0.7133.</li>
+              <li>Using 720 driving clips, we identified conditions under which vision–language models missed hazards. Training on examples from those conditions raised the nine-field score on held-out scenes from 0.6522 to 0.7133.</li>
             </ul>
           </div>
         </article>
@@ -252,23 +268,6 @@
           </div>
         </article>
         <p class="full-list">Full publication list on <a href="https://scholar.google.com/citations?user=1VQ9w4EAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Yujia-Zhao-27">ResearchGate</a>.</p>
-      </section>
-      <section id="preprints" aria-labelledby="pre-heading">
-        <h2 id="pre-heading"><span aria-hidden="true">📄</span> Preprints</h2>
-        <article class="paper" id="precrash">
-          <a class="paper-figure" href="precrash.png" aria-label="Enlarge the pre-crash safety framework">
-            <img loading="lazy" src="precrash.png" width="1461" height="627" alt="Framework for risk-based training, replay of recurring failures and closed-loop evaluation">
-            <span class="badge">Preprint 2026</span>
-          </a>
-          <div class="paper-text">
-            <h3>Towards Pre-Crash Safety in Closed-Loop Autonomous Driving: A Surrogate-Safety-Informed Curriculum and Corrective Replay Framework</h3>
-            <p><strong>Yujia Zhao</strong>, Jie Wang, <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Ying Ni</a>, Haotian Shi, Jie Sun, <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Jian Sun</a></p>
-            <p>August 2026 · DOI 10.2139/ssrn.7275599 · <a href="mailto:zyj0708@tongji.edu.cn?subject=Pre-crash%20safety%20preprint">Request a copy</a></p>
-            <ul>
-              <li>With the same training budget, we compared a risk-based curriculum, replay of recurring failures, and a combination of the two. The combined approach achieved the highest V-Max score on the held-out test set.</li>
-            </ul>
-          </div>
-        </article>
       </section>
       <section id="honors-and-awards" aria-labelledby="honors-heading">
         <h2 id="honors-heading"><span aria-hidden="true">🎖️</span> Honors and Awards</h2>
