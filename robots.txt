@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yujiazhao0708.github.io/sitemap.xml
