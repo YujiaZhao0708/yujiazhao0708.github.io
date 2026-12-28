@@ -73,8 +73,10 @@ for (const filter of filters) {
   const count = papers.filter(paper => matches(paper, key)).length;
   if (key === 'first') {
     const advisorFirst = papers.filter(paper => paper.hasAttribute('data-advisor-first')).length;
-    filter.textContent = 'First author (' + (count - advisorFirst) + ')' +
-      (advisorFirst ? ' + advisor first (' + advisorFirst + ')' : '');
+    filter.textContent = 'First author (' + count + ')';
+    filter.title = advisorFirst
+      ? (count - advisorFirst) + ' as first author, ' + advisorFirst + ' as first student author (advisor listed first).'
+      : 'First-author publications';
   } else {
     filter.textContent = filter.textContent.replace(/\(\d+\)$/, '(' + count + ')');
   }
