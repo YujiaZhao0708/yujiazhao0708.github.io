@@ -59,7 +59,8 @@ const publications = document.querySelector('#selected-publications');
 const filters = Array.from(publications.querySelectorAll('[data-filter]'));
 const papers = Array.from(publications.querySelectorAll('article[data-venue]'));
 const matches = (paper, key) => key === 'all' || (key === 'first'
-  ? paper.hasAttribute('data-first') : paper.dataset.venue === key);
+  ? paper.hasAttribute('data-first') || paper.hasAttribute('data-advisor-first')
+  : paper.dataset.venue === key);
 function showPapers(key) {
   const visible = papers.filter(item => matches(item, key));
   for (const item of papers) item.hidden = !visible.includes(item);
@@ -70,7 +71,13 @@ function showPapers(key) {
 for (const filter of filters) {
   const key = filter.dataset.filter;
   const count = papers.filter(paper => matches(paper, key)).length;
-  filter.textContent = filter.textContent.replace(/\(\d+\)$/, '(' + count + ')');
+  if (key === 'first') {
+    const advisorFirst = papers.filter(paper => paper.hasAttribute('data-advisor-first')).length;
+    filter.textContent = 'First author (' + (count - advisorFirst) + ')' +
+      (advisorFirst ? ' + advisor first (' + advisorFirst + ')' : '');
+  } else {
+    filter.textContent = filter.textContent.replace(/\(\d+\)$/, '(' + count + ')');
+  }
   filter.addEventListener('click', () => {
     if (papers.some(item => '#' + item.id === location.hash)) {
       history.replaceState(null, '', '#selected-publications');
