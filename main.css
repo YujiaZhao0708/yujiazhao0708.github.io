@@ -110,7 +110,9 @@ main ul.news { padding: 0; margin: .55rem 0 1.4rem; list-style: none; }
 #preprints .meta { display: flex; flex-wrap: wrap; gap: .15em 0; }
 #preprints .meta > * { white-space: nowrap; }
 #preprints .meta > * + *::before { content: "·"; margin: 0 .48em; color: var(--muted); }
-#preprints .badge { background: #315e71; }
+#preprints .paper-figure { margin-top: 1.35rem; }
+#preprints .badge { top: auto; bottom: 100%; left: 0; background: #315e71; }
+#preprints .paper-text p:first-of-type :is(a, strong) { white-space: nowrap; }
 #preprints .earlier { margin: .6rem 0 1.55rem; }
 #preprints .earlier .journal { white-space: nowrap; }
 .preprint-link { white-space: nowrap; }
