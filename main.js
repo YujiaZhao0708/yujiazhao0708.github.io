@@ -66,7 +66,7 @@ function showPapers(key) {
   for (const item of papers) item.hidden = !visible.includes(item);
   for (const filter of filters) filter.setAttribute('aria-pressed', String(filter.dataset.filter === key));
   document.querySelector('#pub-status').textContent =
-    'Showing ' + visible.length + ' of ' + papers.length + ' publications.';
+    'Showing ' + visible.length + ' of ' + papers.length + ' papers.';
 }
 for (const filter of filters) {
   const key = filter.dataset.filter;
@@ -81,7 +81,7 @@ for (const filter of filters) {
     filter.textContent = filter.textContent.replace(/\(\d+\)$/, '(' + count + ')');
   }
   filter.addEventListener('click', () => {
-    if (papers.some(item => '#' + item.id === location.hash)) {
+    if (location.hash === '#preprints' || papers.some(item => '#' + item.id === location.hash)) {
       history.replaceState(null, '', '#selected-publications');
     }
     showPapers(key);
@@ -89,6 +89,12 @@ for (const filter of filters) {
   });
 }
 function revealLinkedPaper(hash, scroll) {
+  // Old links to the separate section now open its filter in the unified list.
+  if (hash === '#preprints') {
+    showPapers('preprint');
+    publications.scrollIntoView({block: 'start'});
+    return;
+  }
   const paper = papers.find(item => '#' + item.id === hash);
   if (paper && paper.hidden) {
     showPapers('all');
@@ -104,3 +110,4 @@ document.addEventListener('click', event => {
   }
 });
 window.addEventListener('hashchange', () => revealLinkedPaper(location.hash, true));
+if (location.hash === '#preprints') revealLinkedPaper(location.hash, true);

@@ -21,9 +21,9 @@
   <meta name="twitter:image" content="https://yujiazhao0708.github.io/yujia-zhao.jpeg">
   <meta name="twitter:image:alt" content="Yujia Zhao, Tongji University">
   <link rel="icon" type="image/jpeg" href="yujia-zhao.jpeg">
-  <link rel="stylesheet" href="main.css?v=277823f">
+  <link rel="stylesheet" href="main.css?v=b4c1e99">
   <link rel="license" href="LICENSE.txt">
-  <script defer src="main.js?v=044194c"></script>
+  <script defer src="main.js?v=9473ee2"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -103,7 +103,6 @@
       </button>
       <div class="extra-nav" id="extra-nav">
         <a class="more-news" href="#news">News</a>
-        <a href="#preprints">Preprints</a>
         <a href="#honors-and-awards">Honors and Awards</a>
         <a href="#education">Education</a>
       </div>
@@ -133,7 +132,7 @@
         <h2 id="about-heading"><span aria-hidden="true">💬</span> About Me</h2>
         <p>I am Yujia Zhao, a Ph.D. student in Transportation Engineering at <a href="https://en.tongji.edu.cn/">Tongji University</a>, jointly advised by <a href="https://tops.tongji.edu.cn/info/1031/1187.htm">Prof.&nbsp;Jian&nbsp;Sun</a> and <a href="https://tops.tongji.edu.cn/info/1031/1186.htm">Prof.&nbsp;Ying&nbsp;Ni</a> in the <a href="https://tops.tongji.edu.cn/">TOPS Lab</a>. I received my B.E. in Traffic Engineering from <a href="https://en.swjtu.edu.cn/">Southwest Jiaotong University</a>.</p>
         <p>My main project is <a href="#transuniverse"><strong>TransUniverse (TU)</strong></a>, where I develop AI agents for scientific discovery in transportation. I also study <a href="#autonomous-driving"><strong>end-to-end autonomous driving</strong></a>, focusing on how feedback from closed-loop simulation can guide training.</p>
-        <p>My <a href="#selected-publications">publications</a> include articles in <em>Transportation Research Part C</em>, <em>IEEE Transactions on Intelligent Transportation Systems</em>, and <em>Accident Analysis &amp; Prevention</em>. See also my <a href="#preprints">preprints</a> and <a href="https://dblp.org/pid/198/9165-2">DBLP profile</a>.</p>
+        <p>My <a href="#selected-publications">publications</a> include articles in <em>Transportation Research Part C</em>, <em>IEEE Transactions on Intelligent Transportation Systems</em>, and <em>Accident Analysis &amp; Prevention</em>. See also my <a href="https://dblp.org/pid/198/9165-2">DBLP profile</a>.</p>
         <p>For research questions or collaborations, please contact me at <a href="mailto:zyj0708@tongji.edu.cn">zyj0708@tongji.edu.cn</a>.</p>
       </section>
       <section id="research" aria-labelledby="research-heading">
@@ -201,13 +200,14 @@
       <section id="selected-publications" aria-labelledby="pub-heading">
         <h2 id="pub-heading"><span aria-hidden="true">📝</span> Selected Publications</h2>
         <div class="pub-filter" role="group" aria-label="Filter publications">
-          <button type="button" aria-pressed="true" data-filter="all" title="All publications">All (9)</button>
+          <button type="button" aria-pressed="true" data-filter="all" title="All papers, including preprints">All (14)</button>
           <button type="button" aria-pressed="false" data-filter="first" title="4 as first author, 1 as first student author (advisor listed first).">First author (5)</button>
           <button type="button" aria-pressed="false" data-filter="aap" title="Accident Analysis &amp; Prevention">AA&amp;P (3)</button>
           <button type="button" aria-pressed="false" data-filter="trc" title="Transportation Research Part C">TR Part C (2)</button>
           <button type="button" aria-pressed="false" data-filter="tits" title="IEEE Transactions on Intelligent Transportation Systems">IEEE T-ITS (1)</button>
           <button type="button" aria-pressed="false" data-filter="physica" title="Physica A">Physica A (1)</button>
           <button type="button" aria-pressed="false" data-filter="iv" title="IEEE Intelligent Vehicles Symposium">IEEE IV (2)</button>
+          <button type="button" aria-pressed="false" data-filter="preprint" title="Preprints under review">Preprints (5)</button>
         </div>
         <p class="sr-only" id="pub-status" aria-live="polite"></p>
         <article class="paper" id="precrash" data-venue="aap" data-first>
@@ -336,15 +336,11 @@
             </ul>
           </div>
         </article>
-        <p class="full-list">Full publication list on <a href="https://scholar.google.com/citations?user=1VQ9w4EAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Yujia-Zhao-27">ResearchGate</a>.</p>
-      </section>
-      <section id="preprints" aria-labelledby="preprints-heading">
-        <h2 id="preprints-heading"><span aria-hidden="true">📄</span> Preprints</h2>
-        <article class="paper" id="scene2flow">
+        <article class="paper" id="scene2flow" data-venue="preprint">
           <!-- Figure source: https://arxiv.org/html/2612.24753v1/method_overview.png -->
           <a class="paper-figure" href="scene2flow.jpeg" aria-label="Enlarge the Scene2Flow overview" title="Figure 2 · Scene2Flow overview">
             <img loading="lazy" src="scene2flow.jpeg" width="1000" height="609" alt="Scene2Flow connects a closed-loop driving simulator to measurements of how surrounding vehicles respond">
-            <span class="badge">arXiv 2026</span>
+            <span class="badge">Preprint · Under review</span>
           </a>
           <div class="paper-text">
             <h3><a href="https://arxiv.org/abs/2612.24753">Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle</a></h3>
@@ -355,11 +351,11 @@
             </ul>
           </div>
         </article>
-        <article class="paper" id="riskstage">
+        <article class="paper" id="riskstage" data-venue="preprint">
           <!-- Figure source: https://arxiv.org/html/2611.38776v1/figures/fig2_overview.png -->
           <a class="paper-figure" href="riskstage.png" aria-label="Enlarge the RiskStage framework" title="Figure 2 · RiskStage overview">
             <img loading="lazy" src="riskstage.png" width="1000" height="440" alt="RiskStage reconstructs editable road scenes, searches for challenging interactions and renders synchronized camera views">
-            <span class="badge">arXiv 2026</span>
+            <span class="badge">Preprint · Under review</span>
           </a>
           <div class="paper-text">
             <h3><a href="https://arxiv.org/abs/2611.38776">RiskStage: Low-Cost Scene-Adaptive Generation of Safety-Critical Driving Scenarios with Semantic Feed-Forward Gaussians</a></h3>
@@ -370,11 +366,11 @@
             </ul>
           </div>
         </article>
-        <article class="paper" id="evroot">
+        <article class="paper" id="evroot" data-venue="preprint">
           <!-- Figure source: https://siyingli99.github.io/images/evroot.png -->
           <a class="paper-figure" href="evroot.jpeg" aria-label="Enlarge the EvRoot results" title="EvRoot · Event streams in reconstructed street scenes">
             <img loading="lazy" src="evroot.jpeg" width="1000" height="435" alt="A reconstructed street scene, simulated camera events and a comparison with real event data">
-            <span class="badge">arXiv 2026</span>
+            <span class="badge">Preprint · Under review</span>
           </a>
           <div class="paper-text">
             <h3><a href="https://arxiv.org/abs/2611.37103">Events as Roots: Error-Controlled Continuous-Time Event Simulation in Gaussian Driving Scenes</a></h3>
@@ -385,11 +381,11 @@
             </ul>
           </div>
         </article>
-        <article class="paper" id="aether">
+        <article class="paper" id="aether" data-venue="preprint">
           <!-- Figure source: https://siyingli99.github.io/images/aether.png -->
           <a class="paper-figure" href="aether.png" aria-label="Enlarge the AETHER testbed diagram" title="AETHER · Camera and LiDAR simulation in closed loop">
             <img loading="lazy" src="aether.png" width="1000" height="563" alt="AETHER reconstructs a driving scene and updates camera and LiDAR views as vehicles and pedestrians react">
-            <span class="badge">arXiv 2026</span>
+            <span class="badge">Preprint · Under review</span>
           </a>
           <div class="paper-text">
             <h3><a href="https://arxiv.org/abs/2611.37062">AETHER: An Autonomous-driving Evaluation Testbed with High-fidelity Environment Reconstruction</a></h3>
@@ -400,11 +396,11 @@
             </ul>
           </div>
         </article>
-        <article class="paper" id="egpo">
+        <article class="paper" id="egpo" data-venue="preprint">
           <!-- Figure source: https://fantastic8124.github.io/publication/EGPO -->
           <a class="paper-figure" href="egpo.svg" aria-label="Enlarge the EGPO framework" title="Figure 1 · EGPO framework">
             <img loading="lazy" src="egpo.svg" width="4291" height="1706" alt="EGPO combines rational and adversarial behavior in simulated traffic and compares interactions with log replay and reinforcement learning">
-            <span class="badge">SSRN 2025</span>
+            <span class="badge">Preprint · Under review</span>
           </a>
           <div class="paper-text">
             <h3><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5367491">Optimizing Multi-Agent Behavior for Interactive Autonomous Driving with Equilibrium Value Estimation</a></h3>
@@ -415,13 +411,7 @@
             </ul>
           </div>
         </article>
-        <h3 id="earlier-versions">Earlier versions on SSRN</h3>
-        <ul class="news earlier" aria-labelledby="earlier-versions">
-          <li><time datetime="2026-08">Aug 2026</time><div><a href="https://doi.org/10.2139/ssrn.7275599" title="SSRN 7275599">Pre-crash safety in closed-loop autonomous driving</a> · <a class="journal" href="#precrash">AA&amp;P article</a> · <a href="https://www.researchgate.net/publication/412266843_Towards_Pre-Crash_Safety_in_Closed-Loop_Autonomous_Driving_A_Surrogate-Safety-Informed_Curriculum_and_Corrective_Replay_Framework">ResearchGate</a></div></li>
-          <li><time datetime="2026-05-15">May 15, 2026</time><div><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6770231" title="SSRN 6770231">Cycling capability in microscopic bicycle simulation</a> · <a class="journal" href="#cycling">Physica A article</a></div></li>
-          <li><time datetime="2026-05-13">May 13, 2026</time><div><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6761350" title="SSRN 6761350">Causal chains in driver takeover failures</a> · <a class="journal" href="#chain">TR Part C article</a></div></li>
-          <li><time datetime="2026-02-06">Feb 6, 2026</time><div><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6184772" title="SSRN 6184772">Adaptive takeover requests across stages of driver response</a> · <a class="journal" href="#cbtor">TR Part C article</a></div></li>
-        </ul>
+        <p class="full-list">Full publication list on <a href="https://scholar.google.com/citations?user=1VQ9w4EAAAAJ&amp;hl=en">Google Scholar</a> and <a href="https://www.researchgate.net/profile/Yujia-Zhao-27">ResearchGate</a>.</p>
       </section>
       <section id="honors-and-awards" aria-labelledby="honors-heading">
         <h2 id="honors-heading"><span aria-hidden="true">🎖️</span> Honors and Awards</h2>
